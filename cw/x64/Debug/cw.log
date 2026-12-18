@@ -1,0 +1,66 @@
+﻿  cw.cpp
+D:\y4\cg\lab\20513273\util.h(17,11): warning C4267: 'initializing': conversion from 'size_t' to 'long', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(37,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(84,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(85,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(89,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(90,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+D:\y4\cg\lab\20513273\makeShape.h(195,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'cw.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\minwindef.h(130,9): warning C4005: 'APIENTRY': macro redefinition
+  (compiling source file 'cw.cpp')
+      D:\y4\cg\lab\20513273\external\include\glad\glad.h(32,9):
+      see previous definition of 'APIENTRY'
+  
+D:\y4\cg\lab\20513273\cw.cpp(45,55): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(45,48): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(45,41): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(46,61): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(46,54): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(48,70): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(48,63): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(48,56): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\y4\cg\lab\20513273\cw.cpp(268,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(269,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(273,11): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(274,11): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(276,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(277,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(354,41): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(408,48): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(444,43): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(476,37): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(511,39): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(548,47): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(577,51): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(610,37): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(644,45): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(678,37): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(712,39): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(746,57): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(780,55): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(814,47): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(848,45): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(883,45): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(919,43): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(955,49): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(1120,33): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(1217,54): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(1258,59): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+D:\y4\cg\lab\20513273\cw.cpp(1280,57): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+D:\y4\cg\lab\20513273\bitmap.h(52,1): warning C4715: 'loadbitmap': not all control paths return a value
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  cw.vcxproj -> D:\y4\cg\lab\20513273\x64\Debug\cw.exe
